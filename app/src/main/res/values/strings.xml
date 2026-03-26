@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Magisk模块扫描器</string>
+    <string name="select_module">选择模块ZIP</string>
+    <string name="analyzing">正在分析...</string>
+    <string name="safe">安全</string>
+    <string name="low_risk">低风险</string>
+    <string name="high_risk">高风险</string>
+    <string name="dangerous">危险</string>
+    <string name="no_file_selected">未选择文件</string>
+    <string name="analysis_complete">分析完成</string>
+    <string name="system_partition_modified">检测到系统分区修改</string>
+    <string name="no_system_modification">未检测到系统分区修改</string>
+</resources>
